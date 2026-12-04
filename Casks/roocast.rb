@@ -1,6 +1,6 @@
 cask "roocast" do
-  version "0.15.0"
-  sha256 "e23e2d550a3ab8536261f82f99f12f3260d321166cef7770edb23d3f2056ccca"
+  version "0.16.0"
+  sha256 "37e7a17244210504b4630e08312adc59507c87858c3b47085b04649aa4f45e62"
 
   # Public object URL (Cloudflare R2). Do not point homepage/livecheck at a product site.
   url "https://pub-64ebbf28a53c4384b65e97db467d3eea.r2.dev/Roocast-#{version}.dmg"
